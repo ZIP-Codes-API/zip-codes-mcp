@@ -6,7 +6,7 @@ ZIP boundaries follow USPS carrier routes and are refreshed quarterly. Coverage 
 
 For history, request Census TIGER/Line boundaries from 2010–2026. American Community Survey profiles use consistent field names across the 2011–2024 releases, for ZIP Code areas and census tracts alike. A ZIP's survey estimates come from the Census ZCTA with the same code.
 
-MPP-capable: an optional buy_credits tool lets an agent with an MPP wallet (such as Stripe Link) buy a prepaid API key or add credits to one; the wallet's owner approves each payment.
+x402 and MPP: an optional buy_credits tool lets an agent buy a prepaid API key or add credits to one with x402 (USDC on Base) or MPP (such as Stripe Link); the wallet authorizes each payment.
 
 ## Connect
 
@@ -61,7 +61,7 @@ Add `https://mcp.zip-codes.com/mcp` as a custom connector. It runs in demo mode 
 | Tool | Title | What it does |
 |---|---|---|
 | `about_data` | About this data | Where this server's data comes from: for each dataset the authority behind it, the edition served where the source publishes editions (TIGER/Line, ACS, ZCTA), how often a new release is taken, and a ready-made citation string. |
-| `buy_credits` | Buy credits | Buy a credit pack with a wallet that pays MPP (Machine Payments Protocol) challenges, such as Stripe Link. |
+| `buy_credits` | Buy credits | Buy a credit pack with a wallet. |
 | `city_name_rules` | City name rules | How USPS names a ZIP Code, and which of those names may be used on mail. |
 | `county_reference` | County reference | US counties and county equivalents — all 3,235 of them — with their Census and USPS names, which disagree for over a hundred, plus ANSI code, legal type, land and water area, and USPS delivery footprint. |
 | `distance` | Distance between two places | Distance between two places, in miles and kilometres, plus the compass bearing from the first to the second. |
